@@ -1,0 +1,10 @@
+*.dmg
+*.exe
+*.blockmap
+*.nsis.7z*
+*.yml
+*.yaml
+mac*/
+win*/
+.verify*/
+.DS_Store

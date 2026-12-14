@@ -1,0 +1,39 @@
+AI CHINESE TEACHER 0.1.0 — INSTALLATION
+
+Choose the correct installer
+
+Mac with Apple Silicon (M1, M2, M3, M4, or newer):
+  AI Chinese Teacher-0.1.0-arm64.dmg
+
+Mac with an Intel processor:
+  AI Chinese Teacher-0.1.0.dmg
+
+64-bit Windows 10 or 11 on Intel/AMD:
+  AI Chinese Teacher Setup 0.1.0.exe
+
+To check a Mac's processor, open Apple menu > About This Mac. "Chip" means Apple Silicon; "Processor" with Intel means the Intel version.
+
+macOS 13 or later
+
+1. Open the DMG file.
+2. Drag AI Chinese Teacher into Applications.
+3. Eject the disk image.
+4. Because this free beta has no Apple Developer ID signature or notarization, macOS may warn that Apple cannot check it for malicious software. In Applications, Control-click or right-click AI Chinese Teacher, choose Open, review the warning, and choose Open again if you trust the sender and verified the checksum.
+5. If macOS offers no Open button, open System Settings > Privacy & Security, find the AI Chinese Teacher message under Security, and choose Open Anyway. Only do this for a file obtained from the trusted sender.
+
+Windows 10/11 (64-bit Intel/AMD)
+
+1. Run AI Chinese Teacher Setup 0.1.0.exe.
+2. Because this free beta has no Microsoft/Authenticode signature, Windows SmartScreen may warn that it is an unrecognized app. If you trust the sender and verified the checksum, choose More info > Run anyway.
+3. Follow the installer, choose an installation folder if desired, and launch AI Chinese Teacher.
+
+General
+
+- No account, API key, internet connection, Python installation, or additional downloads are needed after installation.
+- Learning progress and settings are stored locally on each computer. They are not synchronized between devices.
+- Updates are manual during this beta. Keep the original installer if you may need to reinstall.
+- Share SHA256SUMS.txt alongside the installers. On macOS, verify a download with:
+    shasum -a 256 "installer filename"
+  On Windows PowerShell, use:
+    Get-FileHash -Algorithm SHA256 ".\installer filename"
+  Compare the result with SHA256SUMS.txt before opening the installer.
